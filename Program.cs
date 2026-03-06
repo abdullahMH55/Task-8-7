@@ -6,8 +6,6 @@ namespace Task_8_7
     {
         static void Main(string[] args)
         {
-            // ========== PROJECT 1: Point3D ==========
-            Console.WriteLine("========== PROJECT 1: Point3D ==========");
             
             // Basic usage
             Point3D P = new Point3D(10, 10, 10);
